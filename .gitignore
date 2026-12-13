@@ -1,0 +1,33 @@
+# Environment and secret files (never commit real secrets)
+.env
+.env.*
+!.env.example
+credentials/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Vite / React
+node_modules/
+client/dist/
+dist/
+.vite/
+
+# Local databases, logs, temp and OS artifacts
+*.db
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
